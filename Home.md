@@ -5,7 +5,7 @@ Welcome to the NNOS wiki!
 ![動作イメージ](wiki/img/runimg.png)
 
 
-[ver.1.0](wiki/file/NNOS_1.0.zip)
+[ver.1.0 download](wiki/file/NNOS_1.0.zip)
 
 # 実行方法
 中に入っているrun.batを実行すると自動でOSが起動します。<br>
