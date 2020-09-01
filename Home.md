@@ -5,3 +5,5 @@ Welcome to the NNOS wiki!
 
 
 [ver.1.0](wiki/file/NNOS_1.0.zip)
+
+# 実行方法
