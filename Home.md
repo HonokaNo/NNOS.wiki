@@ -7,6 +7,14 @@ Welcome to the NNOS wiki!
 
 [ver.1.0 download](wiki/file/NNOS_1.0.zip)
 
+# 推奨(必要)スペック
+IntelのCPUである必要があります
+今どき買えるCPUであれば大丈夫でしょう
+メモリは64MB以上あれば基本問題ないです
+古い機体以外はほぼ満たされているでしょう
+
+~~まあ仮想環境だから関係ないけど~~
+
 # 実行方法
 中に入っているrun.batを実行すると自動でOSが起動します。<br>
 windowsしか対応していません。<br>
