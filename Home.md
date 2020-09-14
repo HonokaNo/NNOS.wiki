@@ -50,3 +50,6 @@ _ipl.nas daigo.mml daiku.mml fujisan.mml kirakira.mml euc.txt_<br>
 
 **mem**<br>
 メモリの使用量を表示します<br>
+
+**dir**<br>
+入っているファイルを表示します
